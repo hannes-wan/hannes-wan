@@ -1,59 +1,62 @@
 # Hannes Software
 
-Desktop software for people who need to understand a system, shape an artifact, practise a difficult passage, or run a clinic without sending the work through a generic web service.
+Native desktop software for **Windows, macOS (Universal), and Linux** — built for musicians, audio engineers, firmware/network diagnostics teams, and independent clinics who prefer fast local workbenches over cloud accounts and monthly subscriptions.
 
-Hannes Software builds focused **Windows and Linux** workbenches around observable evidence: packets and captures, musical timing and pitch, and clinic records. The engineering thread is consistent—keep sensitive inputs on the desktop, make automated decisions reviewable, and produce artifacts that a human can inspect.
+- **All 18 desktop apps** ship native builds for Windows x64, macOS Universal, and Linux (AppImage / DEB / RPM).
+- **100% Free instruments:** **Type Pad** and **Type Piano** are completely free with no paid upgrade.
+- **All Community Editions are free** to download and evaluate with no trial timer; optional Pro licenses unlock advanced export or unlimited project/preset workflows (see [hannes-software.com/pricing](https://hannes-software.com/pricing/)).
 
-**All Community Editions are free.** Start from [hannes-software.com](https://hannes-software.com/), watch real `-14 LUFS` audio & workflow walkthroughs on [YouTube (@HannesSoftware)](https://www.youtube.com/@HannesSoftware), or install directly from our official Windows Scoop bucket.
+[Official Website](https://hannes-software.com/) · [Music & Audio Hub](https://hannes-software.com/music-tools/) · [8 Free Browser Tools](https://hannes-software.com/tools/) · [macOS Homebrew Tap](https://github.com/hannes-wan/homebrew-tap) · [Windows Scoop Bucket](https://github.com/hannes-wan/scoop-hannes-software)
 
-## Quick install on Windows (Scoop)
+## Music Creation, Amp Sims & Instruments
 
-```powershell
-scoop bucket add hannes-software https://github.com/hannes-wan/scoop-hannes-software
-scoop install hannes-software/thump-forge hannes-software/tone-forge hannes-software/jamloom
-```
+| Product | What it does | Edition | Links |
+| --- | --- | --- | --- |
+| **Practice Rack** | A standalone amp sim and 16-effect guitar practice rack with ordered real-time DSP, Neural Amp, cabinet IR convolution, tuner, looper, and WAV recorder — no DAW needed. | Free Community + Pro | [Website](https://hannes-software.com/practice-rack/) · [Demo](https://hannes-software.com/watch/practice-rack/) · [Repo](https://github.com/hannes-wan/practice-rack-official) |
+| **Thump Forge** | Bass amp sim and 12-module effects rack (standalone + DAW VST3) with parallel compression, Vintage SVT preamp, 32 factory voices, and 5-string BEADG tuner. | Free Community + Pro | [Website](https://hannes-software.com/thump-forge/) · [Demo](https://hannes-software.com/watch/thump-forge/) · [Repo](https://github.com/hannes-wan/thump-forge-official) |
+| **Vocal Forge** | 16-module vocal effects strip (standalone + DAW VST3) with Pitch Tune, De-Esser, Opto Comp, Tube Pre, Formant, Harmonizer, Shimmer Reverb, and 28 factory presets. | Free Community + Pro | [Website](https://hannes-software.com/vocal-forge/) · [Demo](https://hannes-software.com/watch/vocal-forge/) · [Repo](https://github.com/hannes-wan/vocal-forge-official) |
+| **Tone Forge** | Visual node-based modular software synthesizer (standalone + DAW VST3) for patching oscillators, filters, envelopes, and FX in a live audio graph. | Free Community + Pro | [Website](https://hannes-software.com/tone-forge/) · [Demo](https://hannes-software.com/watch/tone-forge/) · [Repo](https://github.com/hannes-wan/tone-forge-official) |
+| **Type Pad** | 16-pad typing drum machine, drag-and-drop sample pad, 16-step swing sequencer, 6-stage Master Bus FX, and DAW VST3 instrument. | **100% Free** | [Website](https://hannes-software.com/type-pad/) · [Demo](https://hannes-software.com/watch/type-pad/) · [Repo](https://github.com/hannes-wan/type-pad-official) |
+| **Type Piano** | A free virtual piano with 88-key computer-keyboard, MIDI controller, and on-screen performance powered by streamed grand-piano samples. | **100% Free** | [Website](https://hannes-software.com/type-piano/) · [Demo](https://hannes-software.com/watch/type-piano/) · [Repo](https://github.com/hannes-wan/type-piano-official) |
 
-Browse all 15 manifests in [scoop-hannes-software](https://github.com/hannes-wan/scoop-hannes-software). Native Linux packages (`.AppImage`, `.deb`, `.rpm`) and Windows setup installers are published on every product's GitHub Releases page and on [hannes-software.com/music-tools/](https://hannes-software.com/music-tools/).
+## Audio Transcription, Sheet Music & Practice Workbenches
 
-## Music analysis, synthesis, and practice systems
+| Product | What it does | Edition | Links |
+| --- | --- | --- | --- |
+| **Session Craft** | A music practice app and DAW VST3 companion combining local HTDemucs 6-stem separation with phase-vocoder slowdown, pitch shift, and A-B loops. | Free Community + Pro | [Website](https://hannes-software.com/session-craft/) · [Demo](https://hannes-software.com/watch/session-craft/) · [Repo](https://github.com/hannes-wan/session-craft-official) |
+| **Backbeat Forge** | Local audio to MIDI drums and editable five-line percussion notation with two-voice drum semantics, PDF charts, and General MIDI channel 10 export. | Free Community + Pro | [Website](https://hannes-software.com/backbeat-forge/) · [Demo](https://hannes-software.com/watch/backbeat-forge/) · [Repo](https://github.com/hannes-wan/backbeat-forge-official) |
+| **LowEnd Forge** | A bass tab generator fusing Basic Pitch onset detection and CREPE monophonic pitch tracking into reviewable four-string tablature and isolated bass WAVs. | Free Community + Pro | [Website](https://hannes-software.com/lowend-forge/) · [Demo](https://hannes-software.com/watch/lowend-forge/) · [Repo](https://github.com/hannes-wan/lowend-forge-official) |
+| **Melody Craft** | Offline audio-to-MIDI melody converter that captures vocal and solo pitch bends with level-matched Recording vs. MIDI A/B playback and piano-roll editing. | Free Community + Pro | [Website](https://hannes-software.com/melody-craft/) · [Demo](https://hannes-software.com/watch/melody-craft/) · [Repo](https://github.com/hannes-wan/melody-craft-official) |
+| **Score Craft** | Offline sheet music scanner (OMR) with pinpoint proofreading against cropped PDF/photo source bars, live playback, and MusicXML/MIDI/WAV export. | Free Community + Pro | [Website](https://hannes-software.com/score-craft/) · [Demo](https://hannes-software.com/watch/score-craft/) · [Repo](https://github.com/hannes-wan/score-craft-official) |
+| **Fretboard Lab** | A guitar chord chart maker that generates voicings under physical fretboard constraints and ranks candidates by hand position, span, open strings, and alternate tunings. | Free Community + Pro | [Website](https://hannes-software.com/fretboard-lab/) · [Demo](https://hannes-software.com/watch/fretboard-lab/) · [Repo](https://github.com/hannes-wan/fretboard-lab-official) |
+| **JamLoom** | Chord-chart backing track creator that turns typed progressions into bass, drums, and harmony accompaniment with stem mutes, loops, and WAV/MIDI export. | Free Community + Pro | [Website](https://hannes-software.com/jamloom/) · [Demo](https://hannes-software.com/watch/jamloom/) · [Repo](https://github.com/hannes-wan/jamloom-official) |
 
-| Product | Engineering core | Official links |
-| --- | --- | --- |
-| **Thump Forge** | Dedicated electric bass amp simulator, 12-module effects rack, chromatic 5-string tuner, and Windows VST3 plugin built for low-latency live practice, tracking, and re-amping. | [Product](https://hannes-software.com/thump-forge/) · [Watch Demo](https://hannes-software.com/watch/thump-forge/) · [Releases](https://github.com/hannes-wan/thump-forge-official) |
-| **Tone Forge** | Virtual modular synthesizer and Windows VST3 instrument with an explicit oscillator, filter, envelope, and stereo effects graph for live MIDI play and sound design. | [Product](https://hannes-software.com/tone-forge/) · [Watch Demo](https://hannes-software.com/watch/tone-forge/) · [Releases](https://github.com/hannes-wan/tone-forge-official) |
-| **JamLoom** | Offline backing-track and chord-chart rehearsal studio with 648 built-in practice charts, real-time bass/drum/guitar accompaniment, independent part mixing, and Type-1 MIDI, WAV, and PDF export. | [Product](https://hannes-software.com/jamloom/) · [Watch Demo](https://hannes-software.com/watch/jamloom/) · [Releases](https://github.com/hannes-wan/jamloom-official) |
-| **Score Craft** | Offline sheet music scanner (OMR) and score proofreading studio that turns printed PDFs and photos into editable grand-staff notation with cropped source previews, Salamander Grand playback, and MusicXML/MIDI/WAV export. | [Product](https://hannes-software.com/score-craft/) · [Watch Demo](https://hannes-software.com/watch/score-craft/) · [Releases](https://github.com/hannes-wan/score-craft-official) |
-| **Melody Craft** | Offline audio-to-MIDI transcription workbench for single vocal or instrument takes, preserving stepped pitch-bend curves, loudness-matched A/B auditioning, and piano-roll editing. | [Product](https://hannes-software.com/melody-craft/) · [Watch Demo](https://hannes-software.com/watch/melody-craft/) · [Releases](https://github.com/hannes-wan/melody-craft-official) |
-| **Fretboard Lab** | Guitar chord chart maker that parses real symbols, generates voicings under physical fretboard constraints, and ranks candidates by position, span, difficulty, and open-string use. | [Product](https://hannes-software.com/fretboard-lab/) · [Watch Demo](https://hannes-software.com/watch/fretboard-lab/) · [Releases](https://github.com/hannes-wan/fretboard-lab-official) |
-| **Type Piano** | Complete free virtual piano whose computer-keyboard, native MIDI, and on-screen 88-key inputs share one performance state, realtime synth, and source-attested streamed grand-piano bank. | [Product](https://hannes-software.com/type-piano/) · [Releases](https://github.com/hannes-wan/type-piano-official) |
-| **Backbeat Forge** | Audio-to-MIDI drums and percussion notation moving from local separation and hit evidence into editable five-line scores, two-voice percussion semantics, and General MIDI channel 10 export. | [Product](https://hannes-software.com/backbeat-forge/) · [Releases](https://github.com/hannes-wan/backbeat-forge-official) |
-| **LowEnd Forge** | Bass tab generator fusing Basic Pitch onset evidence with CREPE monophonic pitch tracking, keeping octave correction, note boundaries, and four-string tablature open to musical review. | [Product](https://hannes-software.com/lowend-forge/) · [Releases](https://github.com/hannes-wan/lowend-forge-official) |
-| **Practice Rack** | Standalone guitar amp sim and practice rack with an ordered real-time DSP chain, nonlinear drive stages, cabinet IR convolution, modulation, delay, reverb, FFT tuning, looping, and WAV capture. | [Product](https://hannes-software.com/practice-rack/) · [Releases](https://github.com/hannes-wan/practice-rack-official) |
-| **Session Craft** | Local music practice app combining HTDemucs stem separation with phase-vocoder time stretching, transposition, aligned loops, and session state for rehearsal without a cloud round trip. | [Product](https://hannes-software.com/session-craft/) · [Releases](https://github.com/hannes-wan/session-craft-official) |
+## Protocol Diagnostics & Capture Engineering
 
-The model output is never treated as an oracle. Timing, confidence, pitches, kit pieces, voicings, loops, and notation remain visible enough to correct—because useful music software must respect the performance, not merely emit a file.
+| Product | What it does | Edition | Links |
+| --- | --- | --- | --- |
+| **Bus Scope** | A free USB analyzer connecting Windows USBPcap and Linux `usbmon` capture readiness to decoded descriptors, HID/CDC/MSC/UVC views, Trace Diff, and replay code generation. | Free Community + Pro | [Website](https://hannes-software.com/bus-scope/) · [Demo](https://hannes-software.com/watch/bus-scope/) · [Repo](https://github.com/hannes-wan/bus-scope-official) |
+| **PCAP Surgery** | PCAP analyzer and packet editor that previews bounded header rewrites, performs supported IPv4/TCP/UDP checksum repairs, and keeps the original capture untouched. | Free Community + Pro | [Website](https://hannes-software.com/pcap-surgery/) · [Demo](https://hannes-software.com/watch/pcap-surgery/) · [Repo](https://github.com/hannes-wan/pcap-surgery-official) |
+| **RTSP Inspector** | RTSP stream tester reconciling RTSP transactions and SDP with RTP packet continuity, RTCP timing, and H.264/H.265 codec readiness for IP camera debugging. | Free Community + Pro | [Website](https://hannes-software.com/rtsp-inspector/) · [Demo](https://hannes-software.com/watch/rtsp-inspector/) · [Repo](https://github.com/hannes-wan/rtsp-inspector-official) |
 
-## Protocol diagnostics and capture engineering
+## Writing & Local Clinic Operations
 
-| Product | Engineering core | Official links |
-| --- | --- | --- |
-| **RTSP Inspector** | An RTSP stream tester that reconciles RTSP transactions and SDP with RTP continuity and RTCP timing, turning camera failures into a reviewable control-plane and media-plane evidence trail. | [Product](https://hannes-software.com/rtsp-inspector/) · [Releases](https://github.com/hannes-wan/rtsp-inspector-official) |
-| **Bus Scope** | A free USB analyzer that connects Linux `usbmon` and Windows USBPcap capture readiness to filtered transfer timelines, setup packets, descriptors, endpoint state, and raw payload evidence. | [Product](https://hannes-software.com/bus-scope/) · [Releases](https://github.com/hannes-wan/bus-scope-official) |
-| **PCAP Surgery** | A PCAP analyzer and editor that previews bounded header rewrites, identifies supported IPv4/TCP/UDP checksum repairs, and keeps packet scope, privacy evidence, and the untouched source visible before export. | [Product](https://hannes-software.com/pcap-surgery/) · [Releases](https://github.com/hannes-wan/pcap-surgery-official) |
+| Product | What it does | Edition | Links |
+| --- | --- | --- | --- |
+| **Story Loom** | Offline screenplay editor in standard Courier Prime format with bundled multi-character voice table reads, stereo Virtual Roundtable Stage, and PDF/Fountain/FDX/WAV export. | Free Community + Pro | [Website](https://hannes-software.com/story-loom/) · [Demo](https://hannes-software.com/watch/story-loom/) · [Repo](https://github.com/hannes-wan/story-loom-official) |
+| **Dental Ark** | Offline dental clinic management software storing patients, appointments, FDI charting, clinical notes, billing, and manifest-backed backups in local SQLite. | Free Community + Pro | [Website](https://hannes-software.com/dental-ark/) · [Demo](https://hannes-software.com/watch/dental-ark/) · [Repo](https://github.com/hannes-wan/dental-ark-official) |
 
-These are not generic packet viewers. They are evidence workbenches: the selected transaction, transfer, packet, byte range, warning, and derived artifact remain connected so a diagnosis can survive handoff.
+## Free Online Browser Tools (No Install Needed)
 
-## Local clinic operations
+Try 8 instant client-side music tools directly in your browser at [hannes-software.com/tools](https://hannes-software.com/tools/):
+[Guitar Chord Finder](https://hannes-software.com/tools/guitar-chord-finder/) · [Reverse Guitar Chord Namer & Capo](https://hannes-software.com/tools/guitar-chord-generator/) · [Chord Progression Generator](https://hannes-software.com/tools/chord-progression-generator/) · [Online Guitar Fretboard](https://hannes-software.com/tools/online-guitar-fretboard/) · [Guitar Scale Finder](https://hannes-software.com/tools/guitar-scale-finder/) · [Drum Beat Generator](https://hannes-software.com/tools/drum-beat-generator/) · [Bassline Generator](https://hannes-software.com/tools/bassline-generator/) · [Tap BPM Counter](https://hannes-software.com/tools/tap-bpm-counter/)
 
-| Product | Engineering core | Official links |
-| --- | --- | --- |
-| **Dental Ark** | A dental clinic management software workflow that keeps patient, appointment, visit, billing, and image records in local SQLite, with native FDI charting, explicit clinical states, and restorable manifest-backed backups. | [Product](https://hannes-software.com/dental-ark/) · [Releases](https://github.com/hannes-wan/dental-ark-official) |
+## Package Managers & Channels
 
-## Channels & public repositories
+- **macOS (Homebrew Cask):** `brew tap hannes-wan/tap` ([hannes-wan/homebrew-tap](https://github.com/hannes-wan/homebrew-tap))
+- **Windows (Scoop):** `scoop bucket add hannes-software https://github.com/hannes-wan/scoop-hannes-software` ([hannes-wan/scoop-hannes-software](https://github.com/hannes-wan/scoop-hannes-software))
+- **Audio Demos & Walkthroughs:** [YouTube (@HannesSoftware)](https://www.youtube.com/@HannesSoftware) · [DEV.to (@hannes_wan)](https://dev.to/hannes_wan) · [Bluesky (@hannes-software.com)](https://bsky.app/profile/hannes-software.com)
 
-- **Website & Demos**: [hannes-software.com](https://hannes-software.com/) · [Music Tools](https://hannes-software.com/music-tools/)
-- **YouTube**: [@HannesSoftware](https://www.youtube.com/@HannesSoftware) (loudness-matched `-14 LUFS` audio demos & walkthroughs)
-- **Windows Scoop Bucket**: [hannes-wan/scoop-hannes-software](https://github.com/hannes-wan/scoop-hannes-software)
-- **Engineering Notes**: [DEV.to (@hannes_wan)](https://dev.to/hannes_wan) · [Bluesky (@hannes-software.com)](https://bsky.app/profile/hannes-software.com)
+---
 
-These public repositories are **proprietary product distribution and community repositories**, not source-code releases. They provide verified desktop releases and SHA-256 checksums, product documentation, and structured bug/feature intake.
+*These public repositories are **proprietary product distribution and community repositories**, not open-source code releases. They host verified desktop releases, SHA-256 checksums, product guides, and structured bug/feature issue trackers.*
